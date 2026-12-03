@@ -35,17 +35,17 @@
     "url": "https://mstdn.massmist.net/",
     "icon": "https://icons.duckduckgo.com/ip3/mstdn.massmist.net.ico",
     "slug": "massmis-don",
-    "status": "down",
+    "status": "up",
     "uptime": "99.57%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "98.84%",
+    "uptimeWeek": "99.83%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "99.53%",
     "time": 1053,
-    "timeDay": 1458,
-    "timeWeek": 1197,
-    "timeMonth": 2386,
-    "timeYear": 1080,
+    "timeDay": 1404,
+    "timeWeek": 1208,
+    "timeMonth": 2354,
+    "timeYear": 1081,
     "dailyMinutesDown": {
       "2025-12-29": 89,
       "2026-01-19": 28,
@@ -57,7 +57,7 @@
       "2026-04-26": 179,
       "2026-09-26": 505,
       "2026-09-25": 355,
-      "2026-12-03": 0
+      "2026-12-03": 17
     }
   }
 ]
